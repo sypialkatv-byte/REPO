@@ -87,7 +87,7 @@ setContentView(layout)
 fun buildBroadcastCommand(text: String, speakers: List<String>): String = when {
 speakers.isEmpty() || speakers.size == 3 -> "Nadaj komunikat: $text"
 speakers.size == 1 -> "Nadaj komunikat na ${speakers[0]}:$text"
-else -> "Nadaj komunikat na ${speakers.joinToString(" i ")}: text"
+else -> "Nadaj komunikat na ${speakers.joinToString(" i ")}: $text"
 }
 fun triggerAssistantBroadcast(context: Context, command: String) {
 BroadcastState.pendingCommand = command
